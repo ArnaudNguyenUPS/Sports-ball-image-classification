@@ -1,0 +1,9 @@
+numpy
+pandas
+Pillow
+scipy
+matplotlib
+seaborn
+scikit-learn
+jupyterlab
+jupytext
